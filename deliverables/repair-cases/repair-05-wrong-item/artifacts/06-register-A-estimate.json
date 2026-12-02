@@ -1,0 +1,14 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "refund-register-entry",
+    "contract_id": "RC-2026-005",
+    "item_id": "A",
+    "amount": 3,
+    "registered_at": "2026-04-22T10:00:00Z",
+    "status": "registered-not-paid"
+  },
+  "signature_b64": "+l5DiXgoKKoFsAu3GwvlJkXgveQn8nf/QjIigFjg7cWGbXLf8/Wd5v9MeWrJHDVxmfT2VcjtLZAo/371cEMmBg=="
+}

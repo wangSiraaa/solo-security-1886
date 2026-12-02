@@ -26,6 +26,7 @@ from .common import (
     DELIVERABLES,
     PRIVATE,
     READER_DIR,
+    REPAIR_DIR,
     TRUST_DIR,
     export_public_key,
     generate_ed25519_key,
@@ -73,6 +74,32 @@ AUTHORITIES: dict[str, dict[str, Any]] = {
         "valid_from": "2025-01-01T00:00:00Z",
         "trust_not_after": None,
     },
+    # --- fictional repair-contract deposit/refund authorities (same regime) ---
+    "repair-owner-2026": {
+        "role": "repair-contract-owner",
+        "valid_from": "2025-01-01T00:00:00Z",
+        "trust_not_after": None,
+    },
+    "repairer-zhang-2026": {
+        "role": "repairer",
+        "valid_from": "2025-01-01T00:00:00Z",
+        "trust_not_after": None,
+    },
+    "repairer-wang-2026": {
+        "role": "repairer",
+        "valid_from": "2025-01-01T00:00:00Z",
+        "trust_not_after": None,
+    },
+    "acceptance-desk-2026": {
+        "role": "independent-acceptance-seal-desk",
+        "valid_from": "2025-01-01T00:00:00Z",
+        "trust_not_after": None,
+    },
+    "cashier-2026": {
+        "role": "contract-cashier",
+        "valid_from": "2025-01-01T00:00:00Z",
+        "trust_not_after": None,
+    },
 }
 
 QIXIA_TEXT = """\
@@ -103,7 +130,7 @@ DENG_YING_B = DENG_YING_A.replace("僧推月下门", "僧敲月下门")
 
 def clean_generated() -> None:
     """Remove generated public cases/bundles while preserving directories."""
-    for d in [BUNDLE_DIR, CASES_DIR, READER_DIR, TRUST_DIR]:
+    for d in [BUNDLE_DIR, CASES_DIR, READER_DIR, TRUST_DIR, REPAIR_DIR]:
         if d.exists():
             for child in d.iterdir():
                 if child.is_dir():
@@ -677,6 +704,8 @@ def build_all(clean: bool = True) -> dict[str, Any]:
     closed = build_registry_closed_variant()
     qixia_closed = build_qixia_registry_closed_variant()
     statement_only = build_registry_statement_only()
+    from .repair import build_all_repair
+    repair_cases = build_all_repair()
     publish_permissions()
     return {
         "qixia_timely": qixia_ok,
@@ -690,4 +719,5 @@ def build_all(clean: bool = True) -> dict[str, Any]:
         "registry_closed": closed,
         "qixia_registry_closed": qixia_closed,
         "statement_only": statement_only,
+        "repair_cases": repair_cases,
     }

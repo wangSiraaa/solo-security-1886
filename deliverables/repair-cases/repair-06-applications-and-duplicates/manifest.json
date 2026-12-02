@@ -1,0 +1,81 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-06-applications-and-duplicates",
+  "title": "Two in-window applications; repeated number read once",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "voucher-B",
+      "path": "artifacts/04-voucher-B.json"
+    },
+    {
+      "id": "seal-B",
+      "path": "artifacts/05-seal-B.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/06-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/07-cash.json"
+    },
+    {
+      "id": "application-A",
+      "path": "artifacts/08-application-A.json"
+    },
+    {
+      "id": "application-B",
+      "path": "artifacts/09-application-B.json"
+    },
+    {
+      "id": "application-A-duplicate",
+      "path": "artifacts/10-application-A-duplicate.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/11-register-A.json"
+    },
+    {
+      "id": "register-B",
+      "path": "artifacts/12-register-B.json"
+    },
+    {
+      "id": "receipt-A",
+      "path": "artifacts/13-receipt-A.json"
+    },
+    {
+      "id": "receipt-B",
+      "path": "artifacts/14-receipt-B.json"
+    },
+    {
+      "id": "receipt-A-duplicate",
+      "path": "artifacts/15-receipt-A-duplicate.json"
+    },
+    {
+      "id": "settlement",
+      "path": "artifacts/16-settlement.json"
+    }
+  ],
+  "notes": [
+    "Both applications are inside their windows and are both honored.",
+    "The repeated application number and repeated receipt number are mis-deliveries honored once; totals are unaffected."
+  ]
+}

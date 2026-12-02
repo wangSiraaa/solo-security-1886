@@ -1,0 +1,18 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "repair-owner-2026",
+  "data": {
+    "type": "refund-application",
+    "contract_id": "RC-2026-006",
+    "application_no": "APP-200",
+    "item_id": "B",
+    "filed_at": "2026-05-01T10:00:00Z",
+    "window": {
+      "start": "2026-04-01T00:00:00Z",
+      "end": "2026-06-15T23:59:59Z"
+    },
+    "requested_amount": 4
+  },
+  "signature_b64": "utNCyiwJvh3NaDh9+D5Li6/Hg28tlVhMJtyLqfcV6cxw5D/O7hDoy5BpyJuVlYTFCylwOM1hNipY+fHBZ9g1Cw=="
+}

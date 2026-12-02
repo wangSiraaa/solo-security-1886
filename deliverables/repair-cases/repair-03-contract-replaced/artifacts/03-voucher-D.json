@@ -1,0 +1,17 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "repairer-wang-2026",
+  "data": {
+    "type": "completion-voucher",
+    "contract_id": "RC-2026-003",
+    "item_id": "D",
+    "project": "door-repair",
+    "acceptance_responsible": "zhao",
+    "performed_on": "2026-02-18",
+    "price_quoted": 2,
+    "created_at": "2026-02-18T16:00:00Z",
+    "repairer": "repairer-wang-2026"
+  },
+  "signature_b64": "DXEfVNrJhe9p4pP9ncsZWaKgCKlueqzdtnHTEJFwkAnbtbH+Z5vI4gTDQVs5zhBpCKT0dAQq2YbN/peZxJIxBA=="
+}

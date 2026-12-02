@@ -1,0 +1,77 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-03-contract-replaced",
+  "title": "Replacement contract governs now; earlier item resolves to its in-force version",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract-v1",
+      "path": "artifacts/01-contract-v1.json"
+    },
+    {
+      "id": "contract-v2",
+      "path": "artifacts/02-contract-v2.json"
+    },
+    {
+      "id": "voucher-D",
+      "path": "artifacts/03-voucher-D.json"
+    },
+    {
+      "id": "seal-D",
+      "path": "artifacts/04-seal-D.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/05-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/06-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/07-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/08-cash.json"
+    },
+    {
+      "id": "application-D",
+      "path": "artifacts/09-application-D.json"
+    },
+    {
+      "id": "application-A",
+      "path": "artifacts/10-application-A.json"
+    },
+    {
+      "id": "register-D",
+      "path": "artifacts/11-register-D.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/12-register-A.json"
+    },
+    {
+      "id": "receipt-D",
+      "path": "artifacts/13-receipt-D.json"
+    },
+    {
+      "id": "receipt-A",
+      "path": "artifacts/14-receipt-A.json"
+    },
+    {
+      "id": "settlement",
+      "path": "artifacts/15-settlement.json"
+    }
+  ],
+  "notes": [
+    "v2 formally replaces v1 (hash-linked) before A's acceptance; A uses v2 cap 5, not v1's 4.",
+    "D was accepted while v1 was in force; it must resolve to v1 cap 2, not v2's 9."
+  ]
+}

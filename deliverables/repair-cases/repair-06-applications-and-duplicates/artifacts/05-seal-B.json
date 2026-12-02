@@ -1,0 +1,21 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "acceptance-desk-2026",
+  "data": {
+    "type": "acceptance-seal",
+    "contract_id": "RC-2026-006",
+    "item_id": "B",
+    "project": "roof-repair",
+    "acceptance_responsible": "liu",
+    "performed_on": "2026-04-25",
+    "concluded_at": "2026-04-27T09:00:00Z",
+    "eligible": true,
+    "eligible_refund": 4,
+    "voucher": {
+      "artifact_id": "voucher-B",
+      "sha256": "9efb19f7fca4bb2f6d8bfebed4254f956ef5fe31c6e1c108773785a30ead2f1a"
+    }
+  },
+  "signature_b64": "lefvB6Qc7w/Sdoc2oCO7DgKV/T8kISrfpc5LR1UKuNoxsPqEUJjD4SoyfGn9G9y0iawRWOacQoRPtcqo3KySDg=="
+}

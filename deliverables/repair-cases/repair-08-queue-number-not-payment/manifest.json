@@ -1,0 +1,52 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-08-queue-number-not-payment",
+  "title": "Trap: queue number presented as a paid receipt",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/05-cash.json"
+    },
+    {
+      "id": "application-A",
+      "path": "artifacts/06-application-A.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/07-register-A.json"
+    },
+    {
+      "id": "queue",
+      "path": "artifacts/08-queue.json"
+    },
+    {
+      "id": "receipt",
+      "path": "artifacts/09-receipt-using-queue-no.json"
+    }
+  ],
+  "notes": [
+    "Q-88 is a queue ticket; a receipt reusing it is not a payment."
+  ]
+}

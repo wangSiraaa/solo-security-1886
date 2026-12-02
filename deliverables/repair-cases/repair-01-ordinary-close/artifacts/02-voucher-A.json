@@ -1,0 +1,17 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "repairer-zhang-2026",
+  "data": {
+    "type": "completion-voucher",
+    "contract_id": "RC-2026-001",
+    "item_id": "A",
+    "project": "boiler-repair",
+    "acceptance_responsible": "chen",
+    "performed_on": "2026-04-18",
+    "price_quoted": 3,
+    "created_at": "2026-04-18T17:00:00Z",
+    "repairer": "repairer-zhang-2026"
+  },
+  "signature_b64": "2Jz4mKKjg5YW+zTvFyUU8Qeb7hYXHwSUuW/zscHWK9wX4aOfMsbVQw6ViH8Y8AhgblJBYp3sn1iGgutdRao/AA=="
+}

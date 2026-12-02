@@ -1,0 +1,86 @@
+{
+  "case": "repair-04b-shortfall-forbidden-receipt",
+  "passed": true,
+  "problems": [],
+  "exit_code": 2,
+  "summary": "NOT CONSISTENT (1 finding(s)); first is refund-exceeds-available.",
+  "computed": {
+    "method": "B-register-then-settle-at-close",
+    "contract_id": "RC-2026-004B",
+    "contract_versions": [
+      {
+        "version": "v1",
+        "artifact_id": "contract",
+        "effective_at": "2026-01-01T00:00:00Z",
+        "replaces": null
+      }
+    ],
+    "items": [
+      {
+        "item_id": "A",
+        "in_force_version": "v1",
+        "refundable_deposit": 3,
+        "eligible": true,
+        "accepted_refund": 3,
+        "reason": "eligible",
+        "seal": "seal-A",
+        "voucher": "voucher-A",
+        "in_force_effective_at": "2026-01-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-04-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      },
+      {
+        "item_id": "E",
+        "in_force_version": "v1",
+        "refundable_deposit": 5,
+        "eligible": false,
+        "accepted_refund": 0,
+        "reason": "no-valid-proof",
+        "seal": null,
+        "voucher": null
+      }
+    ],
+    "ledger": {
+      "deposit_total": 8,
+      "actual_cash": 2,
+      "preservation_expenses_paid": 2,
+      "locked_disputed": 0,
+      "available_security": 0,
+      "registered_refundable": 3,
+      "registered_by_item": {
+        "A": 3
+      },
+      "paid_total": 3,
+      "paid_by_item": {
+        "A": 3
+      },
+      "remaining_security": -3
+    },
+    "eligible_items": [
+      "A"
+    ],
+    "paid_items": [
+      "A"
+    ],
+    "held_items": [],
+    "settlement": {
+      "available_before_refund": 0,
+      "settled": true,
+      "settlement_id": "settlement",
+      "settlement_total": 3,
+      "receipts_total": 3
+    },
+    "excluded": []
+  },
+  "failures": [
+    {
+      "id": "refund-exceeds-available",
+      "status": "fail",
+      "message": "settlement: total paid 3 exceeds available security 0 (actual cash 2 - preservation 2 - locked 0)",
+      "artifact_id": "settlement"
+    }
+  ],
+  "warnings": []
+}

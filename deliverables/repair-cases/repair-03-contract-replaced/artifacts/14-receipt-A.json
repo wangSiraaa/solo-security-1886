@@ -1,0 +1,16 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "refund-receipt",
+    "contract_id": "RC-2026-003",
+    "receipt_no": "R-A-1",
+    "item_id": "A",
+    "application_no": "APP-A",
+    "amount": 5,
+    "paid_at": "2026-06-26T10:00:00Z",
+    "traceable_to": "cash"
+  },
+  "signature_b64": "j8ljNPvRTL1ZGeEv9FeyTh5IpMSsQY/+TeZtKw6Y1bLz+yk5Lj1N4jzS7RG986bwq/AY8h3WjCwUr2tjc7lqCw=="
+}

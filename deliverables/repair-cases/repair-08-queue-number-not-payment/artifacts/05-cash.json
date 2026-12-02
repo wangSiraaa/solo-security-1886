@@ -1,0 +1,13 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "cash-position",
+    "contract_id": "RC-2026-008",
+    "actual_cash": 6,
+    "counted_at": "2026-05-02T18:00:00Z",
+    "description": "interim count"
+  },
+  "signature_b64": "6N2cdfz0sEk8lFUkamSDGlaouda6KBzDJNCxcsC0R86pzTuYg3SZE5SgtX2CCMNh8DnhcKVeo/lw5VtJIlU9AQ=="
+}

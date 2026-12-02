@@ -1,0 +1,69 @@
+{
+  "case": "repair-07-dispute-lock",
+  "passed": true,
+  "problems": [],
+  "exit_code": 0,
+  "summary": "CONSISTENT: contract closed; refunded total 3, receipts and settlement reconcile to the same figure.",
+  "computed": {
+    "method": "B-register-then-settle-at-close",
+    "contract_id": "RC-2026-007",
+    "contract_versions": [
+      {
+        "version": "v1",
+        "artifact_id": "contract",
+        "effective_at": "2026-01-01T00:00:00Z",
+        "replaces": null
+      }
+    ],
+    "items": [
+      {
+        "item_id": "A",
+        "in_force_version": "v1",
+        "refundable_deposit": 5,
+        "eligible": true,
+        "accepted_refund": 5,
+        "reason": "eligible",
+        "seal": "seal-A",
+        "voucher": "voucher-A",
+        "in_force_effective_at": "2026-01-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-04-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      }
+    ],
+    "ledger": {
+      "deposit_total": 5,
+      "actual_cash": 7,
+      "preservation_expenses_paid": 1,
+      "locked_disputed": 3,
+      "available_security": 3,
+      "registered_refundable": 5,
+      "registered_by_item": {
+        "A": 5
+      },
+      "paid_total": 3,
+      "paid_by_item": {
+        "A": 3
+      },
+      "remaining_security": 0
+    },
+    "eligible_items": [
+      "A"
+    ],
+    "paid_items": [
+      "A"
+    ],
+    "held_items": [],
+    "settlement": {
+      "available_before_refund": 3,
+      "settled": true,
+      "settlement_id": "settlement",
+      "settlement_total": 3,
+      "receipts_total": 3
+    },
+    "excluded": []
+  },
+  "failures": [],
+  "warnings": []
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "acceptance-desk-2026",
+  "data": {
+    "type": "acceptance-seal",
+    "contract_id": "RC-2026-001",
+    "item_id": "A",
+    "project": "boiler-repair",
+    "acceptance_responsible": "chen",
+    "performed_on": "2026-04-18",
+    "concluded_at": "2026-04-20T09:00:00Z",
+    "eligible": true,
+    "eligible_refund": 3,
+    "voucher": {
+      "artifact_id": "voucher-A",
+      "sha256": "44dca9808540c9b8fa98f11ed161494bd98ebfa469e2ccb5284019d5b9f831fb"
+    }
+  },
+  "signature_b64": "ekytTzGmUg1I5wiVacWwxKto6I+3BFZCmNB0ygSuCGbfYU/0WCvXW/lyxl45JmDFYltr59nQ2jJxlPaA350zCQ=="
+}

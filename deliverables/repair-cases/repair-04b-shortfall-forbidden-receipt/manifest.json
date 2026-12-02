@@ -1,0 +1,52 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-04b-shortfall-forbidden-receipt",
+  "title": "Trap: a paid-3 receipt is issued although available security is 0",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/05-cash.json"
+    },
+    {
+      "id": "application-A",
+      "path": "artifacts/06-application-A.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/07-register-A.json"
+    },
+    {
+      "id": "receipt-A",
+      "path": "artifacts/08-forbidden-receipt-A.json"
+    },
+    {
+      "id": "settlement",
+      "path": "artifacts/09-settlement.json"
+    }
+  ],
+  "notes": [
+    "Verifier must refuse: refund exceeds available security."
+  ]
+}

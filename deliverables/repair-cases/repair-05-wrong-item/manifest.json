@@ -1,0 +1,41 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-05-wrong-item",
+  "title": "Seal points at another project's voucher; equal price is not identity",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-B",
+      "path": "artifacts/02-voucher-B.json"
+    },
+    {
+      "id": "seal-for-A",
+      "path": "artifacts/03-seal-for-A-wrong.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/05-cash.json"
+    },
+    {
+      "id": "register-A-estimate",
+      "path": "artifacts/06-register-A-estimate.json"
+    }
+  ],
+  "notes": [
+    "No valid completion voucher binds A; the equal quoted price is irrelevant.",
+    "A is not refundable and the estimate is excluded."
+  ]
+}

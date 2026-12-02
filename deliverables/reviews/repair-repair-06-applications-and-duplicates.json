@@ -1,0 +1,97 @@
+{
+  "case": "repair-06-applications-and-duplicates",
+  "passed": true,
+  "problems": [],
+  "exit_code": 0,
+  "summary": "CONSISTENT: contract closed; refunded total 7, receipts and settlement reconcile to the same figure.",
+  "computed": {
+    "method": "B-register-then-settle-at-close",
+    "contract_id": "RC-2026-006",
+    "contract_versions": [
+      {
+        "version": "v1",
+        "artifact_id": "contract",
+        "effective_at": "2026-01-01T00:00:00Z",
+        "replaces": null
+      }
+    ],
+    "items": [
+      {
+        "item_id": "A",
+        "in_force_version": "v1",
+        "refundable_deposit": 3,
+        "eligible": true,
+        "accepted_refund": 3,
+        "reason": "eligible",
+        "seal": "seal-A",
+        "voucher": "voucher-A",
+        "in_force_effective_at": "2026-01-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-04-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      },
+      {
+        "item_id": "B",
+        "in_force_version": "v1",
+        "refundable_deposit": 4,
+        "eligible": true,
+        "accepted_refund": 4,
+        "reason": "eligible",
+        "seal": "seal-B",
+        "voucher": "voucher-B",
+        "in_force_effective_at": "2026-01-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-04-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      }
+    ],
+    "ledger": {
+      "deposit_total": 7,
+      "actual_cash": 10,
+      "preservation_expenses_paid": 1,
+      "locked_disputed": 0,
+      "available_security": 9,
+      "registered_refundable": 7,
+      "registered_by_item": {
+        "A": 3,
+        "B": 4
+      },
+      "paid_total": 7,
+      "paid_by_item": {
+        "A": 3,
+        "B": 4
+      },
+      "remaining_security": 2
+    },
+    "eligible_items": [
+      "A",
+      "B"
+    ],
+    "paid_items": [
+      "A",
+      "B"
+    ],
+    "held_items": [],
+    "settlement": {
+      "available_before_refund": 9,
+      "settled": true,
+      "settlement_id": "settlement",
+      "settlement_total": 7,
+      "receipts_total": 7
+    },
+    "excluded": [
+      {
+        "artifact_id": "receipt-A-duplicate",
+        "reason": "duplicate-receipt-no",
+        "original": "receipt-A"
+      }
+    ]
+  },
+  "failures": [],
+  "warnings": [
+    "duplicate-application-excluded",
+    "duplicate-receipt-excluded"
+  ]
+}

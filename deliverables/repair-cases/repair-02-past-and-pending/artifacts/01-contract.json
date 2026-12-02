@@ -1,0 +1,40 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "repair-owner-2026",
+  "data": {
+    "type": "repair-contract",
+    "contract_id": "RC-2026-002",
+    "version": "v1",
+    "title": "修缮委托（虚构）",
+    "owner": "repair-owner-2026",
+    "currency": "unit",
+    "effective_at": "2026-01-01T00:00:00Z",
+    "created_at": "2026-01-01T00:00:00Z",
+    "items": [
+      {
+        "item_id": "A",
+        "project": "boiler-repair",
+        "acceptance_responsible": "chen",
+        "deadline": "2026-05-31T23:59:59Z",
+        "refundable_deposit": 3,
+        "application_window": {
+          "start": "2026-04-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      },
+      {
+        "item_id": "B",
+        "project": "roof-repair",
+        "acceptance_responsible": "liu",
+        "deadline": "2026-12-15T23:59:59Z",
+        "refundable_deposit": 3,
+        "application_window": {
+          "start": "2026-10-01T00:00:00Z",
+          "end": "2027-01-15T23:59:59Z"
+        }
+      }
+    ]
+  },
+  "signature_b64": "PgynfIpLeO07Z4u4IvvCevH+DQ+UF59W91TvLG/ahZ4BpFxnlFIu6mZ6UhvTOS2jbS96BR9lNePGKJP6fVS2Cg=="
+}

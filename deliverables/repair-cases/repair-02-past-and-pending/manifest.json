@@ -1,0 +1,41 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-02-past-and-pending",
+  "title": "One item passed inspection; another not yet due (Method B ledger)",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/05-cash.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/06-register-A.json"
+    }
+  ],
+  "notes": [
+    "A is accepted and eligible (3) but, under Method B, stays in the general ledger until close: paid = 0.",
+    "B's deadline is 2026-12-15 (future at verification time); no proof yet."
+  ]
+}

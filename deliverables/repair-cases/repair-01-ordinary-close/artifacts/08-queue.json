@@ -1,0 +1,12 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "queue-ticket",
+    "contract_id": "RC-2026-001",
+    "queue_no": "Q-77",
+    "issued_at": "2026-06-25T09:00:00Z"
+  },
+  "signature_b64": "hrnYyNQ7lUVLTKaD1YlDMhS3dsOlNQHDI7/tXmXyFQlkR5YCzCkwhnBSQ6sL7xwV3L7ZyPA6NfT++4KK/A6hCg=="
+}

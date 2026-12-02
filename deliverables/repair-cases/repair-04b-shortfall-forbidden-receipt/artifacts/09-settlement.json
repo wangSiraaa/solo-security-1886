@@ -1,0 +1,26 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "refund-settlement",
+    "contract_id": "RC-2026-004B",
+    "settlement_id": "SET-004B",
+    "closed_at": "2026-06-26T10:00:00Z",
+    "lines": [
+      {
+        "item_id": "A",
+        "amount": 3,
+        "receipt_no": "R-3000"
+      }
+    ],
+    "total_refunded": 3,
+    "reconciliation": {
+      "actual_cash": 2,
+      "preservation_paid": 2,
+      "locked_disputed": 0,
+      "available_security": 0
+    }
+  },
+  "signature_b64": "tvlHJGBeExiyyhgURfnCWfMV0IWl6n1TljJgv9cu58gKBbkZCZ1/9W1Kn/Ea/7+AfxD4EwJIy1uj1m0a76+EBw=="
+}

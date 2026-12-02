@@ -1,0 +1,94 @@
+{
+  "case": "repair-03-contract-replaced",
+  "passed": true,
+  "problems": [],
+  "exit_code": 0,
+  "summary": "CONSISTENT: contract closed; refunded total 7, receipts and settlement reconcile to the same figure.",
+  "computed": {
+    "method": "B-register-then-settle-at-close",
+    "contract_id": "RC-2026-003",
+    "contract_versions": [
+      {
+        "version": "v1",
+        "artifact_id": "contract-v1",
+        "effective_at": "2026-01-01T00:00:00Z",
+        "replaces": null
+      },
+      {
+        "version": "v2",
+        "artifact_id": "contract-v2",
+        "effective_at": "2026-03-01T00:00:00Z",
+        "replaces": "v1"
+      }
+    ],
+    "items": [
+      {
+        "item_id": "A",
+        "in_force_version": "v2",
+        "refundable_deposit": 5,
+        "eligible": true,
+        "accepted_refund": 5,
+        "reason": "eligible",
+        "seal": "seal-A",
+        "voucher": "voucher-A",
+        "in_force_effective_at": "2026-03-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-02-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      },
+      {
+        "item_id": "D",
+        "in_force_version": "v1",
+        "refundable_deposit": 2,
+        "eligible": true,
+        "accepted_refund": 2,
+        "reason": "eligible",
+        "seal": "seal-D",
+        "voucher": "voucher-D",
+        "in_force_effective_at": "2026-01-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-02-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      }
+    ],
+    "ledger": {
+      "deposit_total": 14,
+      "actual_cash": 10,
+      "preservation_expenses_paid": 1,
+      "locked_disputed": 0,
+      "available_security": 9,
+      "registered_refundable": 7,
+      "registered_by_item": {
+        "D": 2,
+        "A": 5
+      },
+      "paid_total": 7,
+      "paid_by_item": {
+        "A": 5,
+        "D": 2
+      },
+      "remaining_security": 2
+    },
+    "eligible_items": [
+      "A",
+      "D"
+    ],
+    "paid_items": [
+      "A",
+      "D"
+    ],
+    "held_items": [],
+    "settlement": {
+      "available_before_refund": 9,
+      "settled": true,
+      "settlement_id": "settlement",
+      "settlement_total": 7,
+      "receipts_total": 7
+    },
+    "excluded": []
+  },
+  "failures": [],
+  "warnings": []
+}

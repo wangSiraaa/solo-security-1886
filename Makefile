@@ -1,4 +1,4 @@
-.PHONY: all demo build online review mutation verify clean
+.PHONY: all demo build online review mutation verify clean repair
 
 all: demo
 
@@ -14,6 +14,10 @@ online:
 review:
 	python3 scripts/external_review.py
 	python3 scripts/mutation_sequence.py
+	python3 scripts/repair_review.py
+
+repair:
+	python3 scripts/repair_review.py
 
 mutation:
 	python3 scripts/mutation_sequence.py

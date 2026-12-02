@@ -1,0 +1,58 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-01-ordinary-close",
+  "title": "Borrowed contract holds 8, preservation 2 paid, A passes for 3 -> pay A 3",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/05-cash.json"
+    },
+    {
+      "id": "application-A",
+      "path": "artifacts/06-application-A.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/07-register-A.json"
+    },
+    {
+      "id": "queue",
+      "path": "artifacts/08-queue.json"
+    },
+    {
+      "id": "receipt-A",
+      "path": "artifacts/09-receipt-A.json"
+    },
+    {
+      "id": "settlement",
+      "path": "artifacts/10-settlement.json"
+    }
+  ],
+  "notes": [
+    "Contract holds 8 in actual cash and 2 preservation is actually paid, so available = 6; A is the only eligible item and pays 3.",
+    "Checkout Q-77 shows only a queue number; it is not a payment.",
+    "Receipts sum and settlement total both equal 3, while the contract still holds 3 (= 6 available - 3 paid)."
+  ]
+}

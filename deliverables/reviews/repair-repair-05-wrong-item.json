@@ -1,0 +1,87 @@
+{
+  "case": "repair-05-wrong-item",
+  "passed": true,
+  "problems": [],
+  "exit_code": 2,
+  "summary": "NOT CONSISTENT (1 finding(s)); first is acceptance-item-mismatch.",
+  "computed": {
+    "method": "B-register-then-settle-at-close",
+    "contract_id": "RC-2026-005",
+    "contract_versions": [
+      {
+        "version": "v1",
+        "artifact_id": "contract",
+        "effective_at": "2026-01-01T00:00:00Z",
+        "replaces": null
+      }
+    ],
+    "items": [
+      {
+        "item_id": "A",
+        "in_force_version": "v1",
+        "refundable_deposit": 3,
+        "eligible": false,
+        "accepted_refund": 0,
+        "reason": "identity-mismatch",
+        "seal": "seal-for-A",
+        "voucher": "voucher-B",
+        "in_force_effective_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "item_id": "B",
+        "in_force_version": "v1",
+        "refundable_deposit": 3,
+        "eligible": false,
+        "accepted_refund": 0,
+        "reason": "no-valid-proof",
+        "seal": null,
+        "voucher": null
+      }
+    ],
+    "ledger": {
+      "deposit_total": 6,
+      "actual_cash": 6,
+      "preservation_expenses_paid": 1,
+      "locked_disputed": 0,
+      "available_security": 5,
+      "registered_refundable": 0,
+      "registered_by_item": {},
+      "paid_total": 0,
+      "paid_by_item": {},
+      "remaining_security": 5
+    },
+    "eligible_items": [],
+    "paid_items": [],
+    "held_items": [],
+    "settlement": {
+      "available_before_refund": 5,
+      "settlement_total": null,
+      "settled": false
+    },
+    "excluded": [
+      {
+        "artifact_id": "register-A-estimate",
+        "item_id": "A",
+        "amount": 3,
+        "reason": "not-eligible-estimate"
+      }
+    ]
+  },
+  "failures": [
+    {
+      "id": "acceptance-item-mismatch",
+      "status": "fail",
+      "message": "seal-for-A: seal/voucher do not bind the named item on project, responsible person and actual performance date (mismatch: ['voucher-project', 'voucher-responsible', 'voucher-item', 'performed-on']); an equal quoted price does not make it the same project",
+      "artifact_id": "seal-for-A",
+      "mismatch": [
+        "voucher-project",
+        "voucher-responsible",
+        "voucher-item",
+        "performed-on"
+      ]
+    }
+  ],
+  "warnings": [
+    "estimate-excluded"
+  ]
+}

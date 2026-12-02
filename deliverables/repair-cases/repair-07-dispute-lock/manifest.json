@@ -1,0 +1,56 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-07-dispute-lock",
+  "title": "Disputed amount locked first; only the remainder is refunded",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "dispute-lock",
+      "path": "artifacts/05-dispute-lock.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/06-cash.json"
+    },
+    {
+      "id": "application-A",
+      "path": "artifacts/07-application-A.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/08-register-A.json"
+    },
+    {
+      "id": "receipt-A",
+      "path": "artifacts/09-receipt-A.json"
+    },
+    {
+      "id": "settlement",
+      "path": "artifacts/10-settlement.json"
+    }
+  ],
+  "notes": [
+    "available = 7 actual cash - 1 preservation - 3 locked = 3; A is paid 3, not its full 5."
+  ]
+}

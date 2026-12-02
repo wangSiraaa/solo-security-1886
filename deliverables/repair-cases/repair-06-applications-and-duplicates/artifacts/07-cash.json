@@ -1,0 +1,13 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "cash-position",
+    "contract_id": "RC-2026-006",
+    "actual_cash": 10,
+    "counted_at": "2026-06-25T18:00:00Z",
+    "description": "closing count"
+  },
+  "signature_b64": "CIslew944EAiHEenenFe7KEDRu/F9PELEBOzlgdHH8ZBA1C/6S8G3MGwJCFYgr7BcV5+BpYHjQIVLEhAXLfVCg=="
+}

@@ -1,26 +1,46 @@
 {
   "coop-governance-2026": {
     "public_key": "coop-governance-2026.pub.pem",
-    "sha256": "6e0826edb2a494e9146bc2de7049d657e7d8205aa3de2206b33ee21cf130a012"
+    "sha256": "363b8eec345c09f3e93e432c6834fc13efec7789b0af5845a65873b07188adce"
   },
   "old-witness-2023": {
     "public_key": "old-witness-2023.pub.pem",
-    "sha256": "58e69a7e495cd895703dde683224154c6c876646ff648297be1b474901f3862a"
+    "sha256": "c122c93b392bf1f136dd9852f5e9142d03973a6b8a9d5cee594ff3da3f9cf1c9"
   },
   "new-witness-2026": {
     "public_key": "new-witness-2026.pub.pem",
-    "sha256": "6c09c12b7020f49eadbf79a230b5a7e7e5d2ab1dac21666527442fca816e738f"
+    "sha256": "7cf74ee73d21b74c5a41a60f55f308f53933543c8982bc84b10c8bbec8c0aba1"
   },
   "registry-2026": {
     "public_key": "registry-2026.pub.pem",
-    "sha256": "be5612baf9bbb4fba8de25e13d1933d8e6b0da6b02f27a715be790c5b6d49e9c"
+    "sha256": "86aef0fe54e6cb11396c37200874bc02927e2bdc1ffaacc59b70847f20fe7a4f"
   },
   "clerk-li-2025": {
     "public_key": "clerk-li-2025.pub.pem",
-    "sha256": "f7ce8480d568f0786ccd78f46d422d56ed0e53183d2455ce8c57e6a1255bc244"
+    "sha256": "d5dfa33debd647d976f45623f8fa3cfacdc418d180e48313a4f329784c60d10d"
   },
   "owner-qixia": {
     "public_key": "owner-qixia.pub.pem",
-    "sha256": "d1b0313e1f7b5a8e2b9227d7849cf99647df27d927ad6964c855fee16ee18552"
+    "sha256": "a86e04728854c9a1ecd794b34e02fb9942052a84c8536453c520eb1f1dd70886"
+  },
+  "repair-owner-2026": {
+    "public_key": "repair-owner-2026.pub.pem",
+    "sha256": "e67321d8ca6bea2a8b91bb3a1cb9cded1d2d44c2a255146e711074b58c4322b7"
+  },
+  "repairer-zhang-2026": {
+    "public_key": "repairer-zhang-2026.pub.pem",
+    "sha256": "1d3cebb3bbf7eeb52e578da699e29097f72d2c6ab10966a3a4b47001a3977976"
+  },
+  "repairer-wang-2026": {
+    "public_key": "repairer-wang-2026.pub.pem",
+    "sha256": "48ad6bb5bceeeebb193d7eb7efc73864507392e763c00224dd3b6a5defae8aff"
+  },
+  "acceptance-desk-2026": {
+    "public_key": "acceptance-desk-2026.pub.pem",
+    "sha256": "b5554966a2f08a31aab5e45859a0f826492b3424ed33e5aca830a850ecf11e34"
+  },
+  "cashier-2026": {
+    "public_key": "cashier-2026.pub.pem",
+    "sha256": "9bf196fb586ad06a414aa1cc1ac7f9d8dd4191360fa1440e994ad49349cecbd2"
   }
 }

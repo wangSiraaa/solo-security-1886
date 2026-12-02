@@ -1,0 +1,13 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "dispute-lock",
+    "contract_id": "RC-2026-007",
+    "locked_amount": 3,
+    "locked_at": "2026-05-10T10:00:00Z",
+    "reason": "unresolved third-party claim"
+  },
+  "signature_b64": "GtD+YBKiphGvpklIIgT5CI0FyVQky0TXYEiojd8HZ9FMqkjN+Fg/gZp9YYo1Sw43VEurkk22DpzkDffdvEZkBw=="
+}

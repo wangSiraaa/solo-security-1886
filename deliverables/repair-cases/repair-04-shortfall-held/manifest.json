@@ -1,0 +1,41 @@
+{
+  "schema": "archive-repair-manifest/1",
+  "case_id": "repair-04-shortfall-held",
+  "title": "Actual cash 2 - preservation 2 = 0 available; A's 3 is held, nothing paid",
+  "method": "B-register-then-settle-at-close",
+  "currency": "unit",
+  "simulated": true,
+  "policy": "policy.json",
+  "trust_dir": "trust",
+  "verifier": "verify_repair_independent.py",
+  "artifacts": [
+    {
+      "id": "contract",
+      "path": "artifacts/01-contract.json"
+    },
+    {
+      "id": "voucher-A",
+      "path": "artifacts/02-voucher-A.json"
+    },
+    {
+      "id": "seal-A",
+      "path": "artifacts/03-seal-A.json"
+    },
+    {
+      "id": "expense",
+      "path": "artifacts/04-preservation.json"
+    },
+    {
+      "id": "cash",
+      "path": "artifacts/05-cash.json"
+    },
+    {
+      "id": "register-A",
+      "path": "artifacts/06-register-A.json"
+    }
+  ],
+  "notes": [
+    "Nominal deposit 8, but the count finds actual cash 2 and preservation actually paid 2, so available security is 0.",
+    "A is eligible for 3 but cannot be funded; no paid-3 receipt is issued."
+  ]
+}

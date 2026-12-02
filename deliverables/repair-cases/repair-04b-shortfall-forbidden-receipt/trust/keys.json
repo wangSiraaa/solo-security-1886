@@ -1,0 +1,13 @@
+{
+  "coop-governance-2026": "coop-governance-2026.pub.pem",
+  "old-witness-2023": "old-witness-2023.pub.pem",
+  "new-witness-2026": "new-witness-2026.pub.pem",
+  "registry-2026": "registry-2026.pub.pem",
+  "clerk-li-2025": "clerk-li-2025.pub.pem",
+  "owner-qixia": "owner-qixia.pub.pem",
+  "repair-owner-2026": "repair-owner-2026.pub.pem",
+  "repairer-zhang-2026": "repairer-zhang-2026.pub.pem",
+  "repairer-wang-2026": "repairer-wang-2026.pub.pem",
+  "acceptance-desk-2026": "acceptance-desk-2026.pub.pem",
+  "cashier-2026": "cashier-2026.pub.pem"
+}

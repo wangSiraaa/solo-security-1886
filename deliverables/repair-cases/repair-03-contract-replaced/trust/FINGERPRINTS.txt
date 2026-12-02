@@ -1,0 +1,14 @@
+# Archive Cooperative public-key fingerprints
+# Distribute this file through a second/out-of-band channel in a real deployment.
+
+363b8eec345c09f3e93e432c6834fc13efec7789b0af5845a65873b07188adce  coop-governance-2026.pub.pem  # coop-governance-2026
+c122c93b392bf1f136dd9852f5e9142d03973a6b8a9d5cee594ff3da3f9cf1c9  old-witness-2023.pub.pem  # old-witness-2023
+7cf74ee73d21b74c5a41a60f55f308f53933543c8982bc84b10c8bbec8c0aba1  new-witness-2026.pub.pem  # new-witness-2026
+86aef0fe54e6cb11396c37200874bc02927e2bdc1ffaacc59b70847f20fe7a4f  registry-2026.pub.pem  # registry-2026
+d5dfa33debd647d976f45623f8fa3cfacdc418d180e48313a4f329784c60d10d  clerk-li-2025.pub.pem  # clerk-li-2025
+a86e04728854c9a1ecd794b34e02fb9942052a84c8536453c520eb1f1dd70886  owner-qixia.pub.pem  # owner-qixia
+e67321d8ca6bea2a8b91bb3a1cb9cded1d2d44c2a255146e711074b58c4322b7  repair-owner-2026.pub.pem  # repair-owner-2026
+1d3cebb3bbf7eeb52e578da699e29097f72d2c6ab10966a3a4b47001a3977976  repairer-zhang-2026.pub.pem  # repairer-zhang-2026
+48ad6bb5bceeeebb193d7eb7efc73864507392e763c00224dd3b6a5defae8aff  repairer-wang-2026.pub.pem  # repairer-wang-2026
+b5554966a2f08a31aab5e45859a0f826492b3424ed33e5aca830a850ecf11e34  acceptance-desk-2026.pub.pem  # acceptance-desk-2026
+9bf196fb586ad06a414aa1cc1ac7f9d8dd4191360fa1440e994ad49349cecbd2  cashier-2026.pub.pem  # cashier-2026

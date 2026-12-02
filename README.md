@@ -83,3 +83,14 @@ scripts/online_flow.py   启动 HTTP 见证进程并办理在线正常稿
 - 登记处闭馆后，完整历史签名包仍可离线验证，但报告在线核对不可用。
 
 具体交割选择和谁持有材料见 [`deliverables/DECISION.md`](deliverables/DECISION.md)；陌生读者操作说明见 [`deliverables/README.md`](deliverables/README.md)。
+
+## 修缮委托保证金退还（同一制度下的第二个动作）
+
+同一套旧见证/签名回条制度还用来核验一份虚构修缮委托的**保证金退还**：验章处按“具名项目 + 验收责任人 + 实际履约日期”签出退费资格，收银岗按“实际现金 − 已实付保全 − 已锁争议款”退还，收据可追查、排队号不算已付、同价不算同项。所选退费方式为**登记可退数、关账时一笔结款**（方式 B，不提前支付）。
+
+```bash
+python3 scripts/repair_review.py             # 9/9 案例复核
+./coop repair-verify deliverables/repair-cases/repair-01-ordinary-close
+```
+
+说明与逐案对照见 [`deliverables/REPAIR.md`](deliverables/REPAIR.md)，机器结果见 [`deliverables/reviews/REPAIR_REVIEW.md`](deliverables/reviews/REPAIR_REVIEW.md)。

@@ -28,6 +28,7 @@ DELIVERABLES = WORKSPACE / "deliverables"
 TRUST_DIR = DELIVERABLES / "trust"
 CASES_DIR = DELIVERABLES / "cases"
 BUNDLE_DIR = DELIVERABLES / "bundles"
+REPAIR_DIR = DELIVERABLES / "repair-cases"
 READER_DIR = DELIVERABLES / "reader-originals"
 
 

@@ -1,0 +1,14 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "preservation-expense",
+    "contract_id": "RC-2026-006",
+    "amount": 1,
+    "actually_paid": true,
+    "paid_at": "2026-01-05T10:00:00Z",
+    "description": "site security"
+  },
+  "signature_b64": "B/r5gmFFlee2+psC6JUrud8tIKrAdelO4itiZjCVdfO+AZmW8KuSQdylqDEK8H+Qbygu1GxTc5dkwUrStiUTCA=="
+}

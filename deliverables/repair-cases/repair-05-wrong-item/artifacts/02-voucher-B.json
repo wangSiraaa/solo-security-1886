@@ -1,0 +1,17 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "repairer-wang-2026",
+  "data": {
+    "type": "completion-voucher",
+    "contract_id": "RC-2026-005",
+    "item_id": "B",
+    "project": "roof-repair",
+    "acceptance_responsible": "liu",
+    "performed_on": "2026-03-05",
+    "price_quoted": 3,
+    "created_at": "2026-03-05T16:00:00Z",
+    "repairer": "repairer-wang-2026"
+  },
+  "signature_b64": "gagX10zC1zus6QwsFDQDvL0iNvEGbBqJyVAXt8d02MhokFKkKMsEzOUPvvj+MIHBpHFSgnSm9VUtjN9X0nUeBg=="
+}

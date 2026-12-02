@@ -51,6 +51,18 @@ def cmd_verify(args: argparse.Namespace) -> int:
     return subprocess.call(cmd)
 
 
+def cmd_repair_verify(args: argparse.Namespace) -> int:
+    verifier = DELIVERABLES / "verify_repair_independent.py"
+    cmd = [sys.executable, str(verifier), args.case]
+    if args.now:
+        cmd += ["--now", args.now]
+    if args.json:
+        cmd += ["--json"]
+    if args.out:
+        cmd += ["--out", args.out]
+    return subprocess.call(cmd)
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Archive Cooperative simulation and evidence builder")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -58,7 +70,6 @@ def main(argv: list[str] | None = None) -> int:
     b = sub.add_parser("build", help="generate keys, manuscripts, receipts, bundles, and mutations")
     b.add_argument("--keep-keys", action="store_true", help="do not clean/recreate simulated keys")
     b.set_defaults(func=cmd_build)
-
     s = sub.add_parser("serve", help="run local simulated witness/registry HTTP service")
     s.add_argument("--host", default="127.0.0.1")
     s.add_argument("--port", type=int, default=0)
@@ -74,6 +85,14 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--json", action="store_true")
     v.add_argument("--out")
     v.set_defaults(func=cmd_verify)
+
+    rv = sub.add_parser("repair-verify",
+                        help="verify a fictional repair-contract deposit/refund case")
+    rv.add_argument("case")
+    rv.add_argument("--now")
+    rv.add_argument("--json", action="store_true")
+    rv.add_argument("--out")
+    rv.set_defaults(func=cmd_repair_verify)
 
     args = p.parse_args(argv)
     return args.func(args)

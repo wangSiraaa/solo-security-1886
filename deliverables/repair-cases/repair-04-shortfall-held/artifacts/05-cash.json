@@ -1,0 +1,13 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "cashier-2026",
+  "data": {
+    "type": "cash-position",
+    "contract_id": "RC-2026-004",
+    "actual_cash": 2,
+    "counted_at": "2026-04-25T18:00:00Z",
+    "description": "stock check: only 2 remains after material use"
+  },
+  "signature_b64": "ArQ2M5IQVxUfzz/yv56KCAlnKA0I+P4I0fExamGnFme3f9IyBldpuz3ug3Ra4MaKc02zAn+V9pmRdbIy6wgNCQ=="
+}

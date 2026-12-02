@@ -31,6 +31,7 @@ echo
 echo "[4/5] Running independent local process from staged ZIP deliverables..."
 python3 scripts/external_review.py
 python3 scripts/mutation_sequence.py
+python3 scripts/repair_review.py
 
 echo
 echo "[5/5] Writing public SHA-256 manifest..."
@@ -42,6 +43,7 @@ paths = [root / 'verify_independent.py', root / 'policy.json',
          root / 'decision.json', root / 'DECISION.md', root / 'README.md']
 paths += sorted((root / 'trust').glob('*'))
 paths += sorted((root / 'bundles').glob('*.zip'))
+paths += sorted((root / 'repair-cases').glob('*.zip'))
 paths += sorted((root / 'reader-originals').glob('*'))
 lines = []
 for p in paths:

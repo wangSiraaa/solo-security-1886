@@ -1,0 +1,75 @@
+{
+  "case": "repair-02-past-and-pending",
+  "passed": true,
+  "problems": [],
+  "exit_code": 0,
+  "summary": "CONSISTENT: no closing yet; registered refundable 3 remains in the general ledger and nothing has been paid.",
+  "computed": {
+    "method": "B-register-then-settle-at-close",
+    "contract_id": "RC-2026-002",
+    "contract_versions": [
+      {
+        "version": "v1",
+        "artifact_id": "contract",
+        "effective_at": "2026-01-01T00:00:00Z",
+        "replaces": null
+      }
+    ],
+    "items": [
+      {
+        "item_id": "A",
+        "in_force_version": "v1",
+        "refundable_deposit": 3,
+        "eligible": true,
+        "accepted_refund": 3,
+        "reason": "eligible",
+        "seal": "seal-A",
+        "voucher": "voucher-A",
+        "in_force_effective_at": "2026-01-01T00:00:00Z",
+        "application_window": {
+          "start": "2026-04-01T00:00:00Z",
+          "end": "2026-06-15T23:59:59Z"
+        }
+      },
+      {
+        "item_id": "B",
+        "in_force_version": "v1",
+        "refundable_deposit": 3,
+        "eligible": false,
+        "accepted_refund": 0,
+        "reason": "awaiting-deadline-or-proof",
+        "seal": null,
+        "voucher": null
+      }
+    ],
+    "ledger": {
+      "deposit_total": 6,
+      "actual_cash": 6,
+      "preservation_expenses_paid": 1,
+      "locked_disputed": 0,
+      "available_security": 5,
+      "registered_refundable": 3,
+      "registered_by_item": {
+        "A": 3
+      },
+      "paid_total": 0,
+      "paid_by_item": {},
+      "remaining_security": 5
+    },
+    "eligible_items": [
+      "A"
+    ],
+    "paid_items": [],
+    "held_items": [
+      "A"
+    ],
+    "settlement": {
+      "available_before_refund": 5,
+      "settlement_total": null,
+      "settled": false
+    },
+    "excluded": []
+  },
+  "failures": [],
+  "warnings": []
+}
